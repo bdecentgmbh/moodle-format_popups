@@ -26,7 +26,7 @@ defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'format_popups';
 $plugin->release = '1.1';
-$plugin->version = 2024041510;
+$plugin->version = 2024041511;
 $plugin->requires = 2024041600;
 $plugin->supports = [404, 503];
 $plugin->maturity = MATURITY_STABLE;
